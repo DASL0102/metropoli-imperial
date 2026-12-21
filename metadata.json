@@ -1,0 +1,6 @@
+{
+  "name": "Metrópoli Imperial — Monopoly Multijugador",
+  "description": "Juego de Monopoly multijugador en línea en tiempo real con tablero ilustrado Art Déco, subastas en vivo, intercambios entre jugadores y bots opcionales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
